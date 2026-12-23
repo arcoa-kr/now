@@ -23,7 +23,7 @@ window.ARCOA_DATA = {
       englishName: "arcoi",
       koreanName: "아르코이",
       title: "",
-      description: "하루 한 장, 오늘의 타로 · 마음일기",
+      description: "오늘의 타로 · 마음일기",
       url: "https://arcoi.arcoa.kr",
       urlLabel: "arcoi.arcoa.kr ↗",
       status: "",
@@ -60,17 +60,24 @@ window.ARCOA_DATA = {
       url: "https://arcoa.kr/wallpaper",
       urlLabel: "arcoa.kr/wallpaper ↗"
     },
-/*
-{
-  label: "Maker’s Notes",
-  description: "디자이너의 제품 개발기",
-  detail: "설계와 전환의 기록",
-  locales: [
-    { label: "KR", url: "" },
-    { label: "EN", url: "" }
-  ]
-}
-*/
+    {
+      label: "Tarot · Goods",
+      description: "",
+      detail: "(예정) 팔로우하고 펀딩 소식을 빠르게 받아보세요.",
+      url: "https://tumblbug.com/u/arcoa",
+      urlLabel: "tumblbug/arcoa ↗"
+    },
+    /*
+    {
+      label: "Maker’s Notes",
+      description: "디자이너의 제품 개발기",
+      detail: "설계와 전환의 기록",
+      locales: [
+        { label: "KR", url: "" },
+        { label: "EN", url: "" }
+      ]
+    }
+    */
   ],
   featured: {
     heading: "앱인토스",
